@@ -14,7 +14,6 @@ base:
 # Anchor for scheduling defaults (https://ref.coddy.tech/yaml/yaml-anchors)
 schedule-base: &schedule-base
     schedule: '08:00'
-    schedule-log: "/var/log/resticprofile/{{ .Profile.Name }}.log"
     schedule-permission: system
     schedule-lock-wait: "15m"
 
