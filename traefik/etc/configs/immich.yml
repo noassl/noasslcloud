@@ -1,0 +1,14 @@
+http:
+  routers:
+    immich:
+      rule: "Host(`immich.neissl.at`)"
+      entryPoints: "websecure"
+      service: immich
+      tls:
+        certResolver: "hetzner"
+        domains:
+          - main: "immich.neissl.at"
+    immich:
+      loadBalancer:
+        servers:
+          - url: {{ env "IMMICH_IP" }}
