@@ -8,6 +8,7 @@ http:
         certResolver: "hetzner"
         domains:
           - main: "immich.neissl.at"
+  services:
     immich:
       loadBalancer:
         servers:
