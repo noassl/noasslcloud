@@ -8,6 +8,8 @@ http:
         certResolver: "hetzner"
         domains:
           - main: "immich.neissl.at"
+      respondingTimeouts: # timeouts für uploads erhöhen, lt. https://docs.immich.app/administration/reverse-proxy#traefik-proxy-example-config
+        readTimeout: "600s"
   services:
     immich:
       loadBalancer:
